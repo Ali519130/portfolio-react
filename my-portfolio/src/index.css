@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Luxury scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0a0a;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(#fbbf24, #b45309);
+  border-radius: 4px;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Luxury selection color */
+::selection {
+  background: #fbbf24;
+  color: #000;
+}
+
+
+   /* Luxury scrollbar */
+   ::-webkit-scrollbar {
+     width: 8px;
+   }
+   ::-webkit-scrollbar-track {
+     background: #0a0a0a;
+   }
+   ::-webkit-scrollbar-thumb {
+     background: linear-gradient(#fbbf24, #b45309);
+     border-radius: 4px;
+   }
+
+   /* Smooth scrolling */
+   html {
+     scroll-behavior: smooth;
+   }
+
+   /* Luxury selection color */
+   ::selection {
+     background: #fbbf24;
+     color: #000;
+   }
+   .logo-container {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem; /* Equivalent to gap-3 in Tailwind */
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.logo-container:hover {
+  transform: scale(1.05);
+}
+
+.logo-badge {
+  width: 2.5rem; /* w-10 */
+  height: 2.5rem; /* h-10 */
+  border-radius: 9999px; /* rounded-full */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(to bottom right, #fbbf24, #fb923c, #facc15); /* from-amber-400 via-orange-400 to-yellow-500 */
+  box-shadow: 0 10px 15px rgba(251, 191, 36, 0.2); /* shadow-lg shadow-amber-500/30 */
+  transition: box-shadow 0.3s ease;
+}
+
+.logo-container:hover .logo-badge {
+  box-shadow: 0 10px 25px rgba(251, 191, 36, 0.5); /* group-hover:shadow-amber-500/50 */
+}
+
+.logo-badge-text {
+  font-weight: bold;
+  font-size: 1.125rem; /* text-lg */
+  color: #0f172a; /* text-slate-950 */
+}
+
+.logo-text-container {
+  display: flex;
+  flex-direction: column;
+}
+
+.logo-text {
+  font-size: 1.25rem; /* text-xl */
+  font-weight: bold;
+  letter-spacing: -0.025em; /* tracking-tight */
+  background: linear-gradient(to right, #fcd34d, #fb923c, #fde047); /* from-amber-300 via-orange-300 to-yellow-400 */
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.logo-text span {
+  color: #fbbf24; /* text-amber-400 */
+}
+
+.logo-subtext {
+  font-size: 0.75rem; /* text-xs */
+  color: rgba(251, 191, 36, 0.8); /* text-amber-400/80 */
+  letter-spacing: 0.05em; /* tracking-widest */
+}
